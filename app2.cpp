@@ -14,6 +14,12 @@ int main ()
     cout << "Masukkan Panjang :";
     cin >> lebar;
 
+    //langkah 4
+    luas = panjang * lebar;
+
+    //langkah 5
+    cout << "hasilnya :" << luas;
+
 }
 
 
