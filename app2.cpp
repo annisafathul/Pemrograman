@@ -8,10 +8,10 @@ int main ()
 
     //langkah 2
     cout << "Masukkan Panjang :";
-    cin >> lebar;
+    cin >> panjang;
 
     //langkah 3
-    cout << "Masukkan Panjang :";
+    cout << "Masukkan lebar :";
     cin >> lebar;
 
     //langkah 4
@@ -20,7 +20,7 @@ int main ()
     //langkah 5
     cout << "hasilnya :" << luas;
 
-}
+} //selesai
 
 
 
